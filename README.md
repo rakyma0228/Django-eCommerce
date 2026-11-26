@@ -26,9 +26,6 @@ Ecommerce website built with Django 2.2.3, Python 3.7.3, and AWS
 `Order Success Page`
 ![image](https://user-images.githubusercontent.com/29988949/66291657-3e091880-e897-11e9-830b-6cf44e72a995.png)
 
-
-
-
 # Installation
 
 `git clone https://github.com/zinmyoswe/Django-Ecommerce.git`
@@ -75,12 +72,3 @@ python manage.py createsuperuser
 Username : admin
 Password : 12345678
 ```
-# Demo
-
-http://djangoecommerce.pythonanywhere.com
-
-# HTML Template
-
-https://colorlib.com/etc/fashe/index.html
-
-
